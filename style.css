@@ -3789,7 +3789,11 @@ nav a {
     border-radius: 50%;
     background: #e9ad4c;
     color: #183b30;
-    font-size: 1.5rem
+    font-size: 40px;
+    font-weight: 800;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .corner-address b,
@@ -4236,5 +4240,32 @@ nav a {
 
     .bill-line-total {
         margin-right: auto
+    }
+    .btn {
+        padding: .8rem 1rem;
+    }
+    .pick-small {
+        grid-template-columns: 45% 1fr;
+    }
+    .pick-small .pick-add {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+    .moment-copy h2 {
+        font-size: 3rem;
+    }
+    .moment-section {
+        padding-left: 7vw;
+        padding-right: 7vw;
+    }
+    .moment-sticker b {
+        font: 400 0.8rem Shrikhand, Georgia, serif;
+    }
+    .hours-title.rv.in{
+        min-width: 100%;
+    }
+    .hours-title h2 {
+        font-size: 4rem;
     }
 }
