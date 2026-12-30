@@ -3790,7 +3790,7 @@ nav a {
     background: #e9ad4c;
     color: #183b30;
     font-size: 40px;
-    font-weight: 800;
+    font-weight: 500;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -4266,6 +4266,6 @@ nav a {
         min-width: 100%;
     }
     .hours-title h2 {
-        font-size: 4rem;
+        font-size: 3.3rem;
     }
 }
